@@ -1,0 +1,5 @@
+# Versions used for the check in data/README.md (Python 3.12)
+numpy==2.1.2
+scipy==1.16.2
+pandas==2.3.2
+vitaldb==1.5.8

@@ -79,7 +79,7 @@ experiments/
 figures/                one script per group of paper figures -> figures/out/
 results/                stored results of the paper (small CSV files)
 cluster/                example launchers for GPU machines
-data/                   VitalDB data go here (not included), see data/README.md
+data/                   script that builds the VitalDB data (data/README.md)
 renv.lock               R package versions
 ```
 
@@ -146,9 +146,10 @@ Environment variables used by all scripts:
 `make_data.R` reproduces the stored paper data exactly.
 
 The VitalDB data (Lee et al., 2022, *Scientific Data*) are openly
-available at <https://vitaldb.net> under the terms of that site. We do not
-redistribute them. `data/README.md` lists the three input files, their
-format and the preprocessing.
+available at <https://vitaldb.net> under the terms of that site.
+`data/make_vitaldb_data.py` downloads the cases and builds the three input
+files; `data/README.md` describes the preprocessing and how the script was
+checked against the paper files.
 
 ## Software environment
 
@@ -172,3 +173,10 @@ So a rerun gives new draws of the same estimators, not identical numbers.
 
 MIT, see `LICENSE`. The vendored DistributionIV variants keep their own MIT
 licence. The HSIC-X code is not included.
+
+## Use of AI tools
+
+The methods, experiments and results are the authors' work. Claude
+(Anthropic) was used only for the final version of this repository:
+collecting the code from the project folders, cleaning and documenting it,
+and checking that it reproduces the paper results.

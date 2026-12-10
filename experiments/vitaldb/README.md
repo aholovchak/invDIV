@@ -1,12 +1,13 @@
 # VitalDB: cardiac output from PPG (real-data experiment)
 
-Prediction of cardiac output (CO, Y) from raw PPG segments (X) with 10-fold
+Prediction of cardiac output (CO, Y) from 10 s PPG segments (X) with 10-fold
 subject-wise cross-validation. Each subject is one environment; Z is the
 one-hot subject indicator. Held-out subjects are never used for fitting, so the
 test distribution of (X, Y) is that of new subjects. The figures show, for each
 method, the mean of the subject-level losses above their q-quantile (CVaR).
 
-The data are not in the repository; see `data/README.md`.
+The data are not in the repository; `data/make_vitaldb_data.py` builds them
+(see `data/README.md`).
 
 ## Files
 
