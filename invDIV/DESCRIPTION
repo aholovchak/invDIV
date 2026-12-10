@@ -1,0 +1,25 @@
+Package: invDIV
+Type: Package
+Title: Invariant Distributional Prediction under Exogenous Shifts
+Version: 1.0.0
+Authors@R: person("Anastasiia", "Holovchak", email = "anastasiia.holovchak@stat.math.ethz.ch", role = c("aut", "cre"))
+Description: Fits the invDIV model. A generator for the conditional
+    distribution of the predictors X given the exogenous variables Z, a
+    representation h(X, Z) of the part of X not explained by Z, and an outcome
+    generator for the conditional distribution of Y given X and the
+    representation are estimated with the energy score. The fitted model
+    gives predictions of conditional means and quantiles that are invariant
+    under shifts in the distribution of Z. Predictors, exogenous variables and
+    outcomes can be univariate or multivariate.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.3)
+Imports: 
+    torch, 
+    checkmate,
+    mvtnorm
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1

@@ -1,0 +1,17 @@
+# new results and figures (stored paper results are in results/)
+output/
+figures/out/
+# VitalDB data cannot be redistributed
+data/vitaldb/
+*.npy
+# R / OS
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+renv/library/
+renv/staging/
+# Python
+__pycache__/
+.venv*/
+lightning_logs/

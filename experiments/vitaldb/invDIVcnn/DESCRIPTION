@@ -1,0 +1,21 @@
+Package: invDIV
+Type: Package
+Title: Estimation of Invariant Distributions using the Distributional Intrumental Variables Models
+Version: 0.1.0
+Authors@R: person("Holovchak", "Anastasiia", email = "anastasiia.holovchak@stat.math.ethz.ch", role = c("aut", "cre"))
+Description: This package fits distributional instrumental variable models for estimation of nonlinear causal effects. 
+    Instruments, predictors and targets can be univariate or multivariate. 
+    Functionality includes estimation of conditional mean, estimation of conditional quantiles, or sampling from the fitted distribution. Training is done full-batch on CPU.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: 
+    torch, 
+    checkmate,
+    mvtnorm
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Maintainer: Anastasiia Holovchak <anastasiia.holovchak@stat.math.ethz.ch>
