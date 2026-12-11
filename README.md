@@ -1,4 +1,4 @@
-# InvDIV: Invariant Distributional Prediction under Exogenous Shifts
+# InvDIV: Invariant Distributional Prediction. A generative approach under exogenous shifts
 
 This repository contains
 
